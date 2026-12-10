@@ -12,10 +12,20 @@ enableRobotsTXT = true
   description = "Junghyun Park — Ph.D. student at SNU CompSec Lab. GPU security."
   author = "Junghyun Park"
   role = "Ph.D. Student, CompSec Lab @ Seoul National University"
+  profileImage = "/profile.png"
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowCodeCopyButtons = true
   ShowPostNavLinks = true
+
+  [[params.contacts]]
+    name = "email"
+    label = "mastpark2001@snu.ac.kr"
+    url = "mailto:mastpark2001@snu.ac.kr"
+  [[params.contacts]]
+    name = "x"
+    label = "@junghyunpark9"
+    url = "https://x.com/junghyunpark9"
 
 [[menu.main]]
   name = "About"

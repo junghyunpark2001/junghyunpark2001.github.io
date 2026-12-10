@@ -1,11 +1,28 @@
 {{- define "main" }}
 <article class="post-single home-about">
-  <header class="post-header">
-    <h1 class="post-title">{{ site.Title }}</h1>
-    <p class="home-role">{{ site.Params.role | markdownify }}</p>
+  <header class="home-header">
+    {{- with site.Params.profileImage }}
+    <img class="home-photo" src="{{ . | relURL }}" alt="{{ site.Title }}" width="120" height="120">
+    {{- end }}
+    <div>
+      <h1 class="post-title">{{ site.Title }}</h1>
+      <p class="home-role">{{ site.Params.role | markdownify }}</p>
+    </div>
   </header>
   <div class="post-content md-content">
     {{ .Content }}
+    {{- with site.Params.contacts }}
+    <h2 id="contact">Contact</h2>
+    <ul class="contact-list">
+      {{- range . }}
+      <li>
+        <a href="{{ .url | safeURL }}" {{ if not (hasPrefix .url "mailto:") }}target="_blank" rel="noopener noreferrer me"{{ end }}>
+          <span class="contact-icon">{{ partial "svg.html" . }}</span>{{ .label }}
+        </a>
+      </li>
+      {{- end }}
+    </ul>
+    {{- end }}
   </div>
 </article>
 {{- end }}

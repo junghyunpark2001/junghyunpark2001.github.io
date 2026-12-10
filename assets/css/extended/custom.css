@@ -1,4 +1,11 @@
+.home-header { display: flex; align-items: center; gap: 24px; margin-bottom: 24px; }
+.home-photo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; flex-shrink: 0; margin: 0 !important; }
 .home-role { color: var(--secondary); margin-top: 4px; }
+@media (max-width: 480px) { .home-header { flex-direction: column; text-align: center; } }
 .home-about .post-content h2 { border-bottom: 1px solid var(--border); padding-bottom: 4px; }
 .home-about .entry-date { color: var(--secondary); font-size: 0.9em; margin-bottom: 0; }
 .home-about .entry-date + p { margin-top: 2px; }
+.contact-list { list-style: none; padding-left: 0 !important; }
+.contact-list li { margin: 6px 0; }
+.contact-list a { display: inline-flex; align-items: center; gap: 10px; box-shadow: none !important; }
+.contact-icon svg { width: 20px; height: 20px; display: block; }
