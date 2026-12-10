@@ -1,5 +1,5 @@
 baseURL = "https://example.org/"   # 배포 시 GitHub Actions가 자동으로 덮어씀
-languageCode = "en-us"
+locale = "en-us"
 title = "Junghyun Park"
 theme = "PaperMod"
 enableRobotsTXT = true
