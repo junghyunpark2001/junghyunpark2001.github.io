@@ -1,0 +1,4 @@
+.home-role { color: var(--secondary); margin-top: 4px; }
+.home-about .post-content h2 { border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+.home-about .entry-date { color: var(--secondary); font-size: 0.9em; margin-bottom: 0; }
+.home-about .entry-date + p { margin-top: 2px; }

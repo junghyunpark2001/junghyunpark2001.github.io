@@ -9,51 +9,32 @@ enableRobotsTXT = true
 
 [params]
   env = "production"
-  description = "GPU security, driver bugs, and DL compiler testing."
+  description = "Junghyun Park — Ph.D. student at SNU CompSec Lab. GPU security."
   author = "Junghyun Park"
+  role = "Ph.D. Student, CompSec Lab @ Seoul National University"
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowCodeCopyButtons = true
   ShowPostNavLinks = true
-  ShowToc = true
 
-  [params.homeInfoParams]
-    Title = "Junghyun Park"
-    Content = """
-Ph.D. student at the [CompSec Lab](https://compsec.snu.ac.kr/), Seoul National University.
-I work on **GPU security** — logic and access-control bugs in GPU drivers,
-memory safety in GPU kernels — and **deep learning compiler testing**.
-"""
-
-  [[params.socialIcons]]
-    name = "email"
-    url = "mailto:mastpark2001@snu.ac.kr"
-  [[params.socialIcons]]
-    name = "cv"
-    url = "/cv.pdf"
-  [[params.socialIcons]]
-    name = "rss"
-    url = "/index.xml"
-
-[[menu.main]]
-  name = "Posts"
-  url = "/posts/"
-  weight = 10
 [[menu.main]]
   name = "About"
-  url = "/about/"
+  url = "/"
+  weight = 10
+[[menu.main]]
+  name = "Blog"
+  url = "/posts/"
   weight = 20
 [[menu.main]]
-  name = "Tags"
-  url = "/tags/"
+  name = "CV"
+  url = "/cv.pdf"
   weight = 30
-[[menu.main]]
-  name = "Search"
-  url = "/search/"
-  weight = 40
 
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS"]
+
+[markup.goldmark.renderer]
+  unsafe = true
 
 [markup.highlight]
   noClasses = false
