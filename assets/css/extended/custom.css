@@ -9,3 +9,5 @@
 .contact-list li { margin: 6px 0; }
 .contact-list a { display: inline-flex; align-items: center; gap: 10px; box-shadow: none !important; }
 .contact-icon svg { width: 20px; height: 20px; display: block; }
+.reward-line { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.reward { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }

@@ -12,13 +12,22 @@ in GPU drivers. I am also interested in detecting memory-safety bugs in GPU
 kernels and analyzing their security impact. In addition, I study **deep learning
 compiler testing** to identify security vulnerabilities and performance regressions.
 
-## Reported Vulnerabilities
+## Vulnerabilities & Exploits
 
-- **NVIDIA GPU Driver** — CVE-2026-47563, CVE-2026-47559, CVE-2026-47591
-
-## Hacking Competitions
-
-- **ZeroDay.cloud 2026** — Exploited the Ubuntu kernel and the NVIDIA Container Toolkit. Reward: $60,000 (Team: CompSec@SNU)
+<ul>
+  <li><strong><a href="https://www.zeroday.cloud/2026-competition" target="_blank" rel="noopener">ZeroDay.cloud 2026</a></strong> (Team: CompSec@SNU)
+    <ul>
+      <li><span class="reward-line"><span>Exploited the Ubuntu kernel and the NVIDIA Container Toolkit</span><span class="reward">$60,000</span></span></li>
+    </ul>
+  </li>
+  <li><strong><a href="https://github.com/NVIDIA/product-security/tree/main/2026/5861" target="_blank" rel="noopener">NVIDIA GPU Driver</a></strong>
+    <ul>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47563" target="_blank" rel="noopener">CVE-2026-47563</a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47559" target="_blank" rel="noopener">CVE-2026-47559</a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47591" target="_blank" rel="noopener">CVE-2026-47591</a></li>
+    </ul>
+  </li>
+</ul>
 
 ## Publications
 
