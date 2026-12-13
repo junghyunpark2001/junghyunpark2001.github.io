@@ -21,9 +21,9 @@ compiler testing** to identify security vulnerabilities and performance regressi
   </li>
   <li><strong>NVIDIA GPU Driver</strong>
     <ul>
-      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47563" target="_blank" rel="noopener">CVE-2026-47563</a>: Kernel NULL pointer dereference<a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47563" target="_blank" rel="noopener">Code</a></li>
-      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47559" target="_blank" rel="noopener">CVE-2026-47559</a>: Cross-user GPU memory read/write<a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47559" target="_blank" rel="noopener">Code</a></li>
-      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47591" target="_blank" rel="noopener">CVE-2026-47591</a>: Read-only memory bypass leading to root<a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47591" target="_blank" rel="noopener">Code</a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47563" target="_blank" rel="noopener">CVE-2026-47563</a>: Kernel NULL pointer dereference<a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47563" target="_blank" rel="noopener">Code</a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47559" target="_blank" rel="noopener">CVE-2026-47559</a>: Cross-user GPU memory read/write<a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47559" target="_blank" rel="noopener">Code</a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47591" target="_blank" rel="noopener">CVE-2026-47591</a>: Read-only memory bypass leading to root<a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47591" target="_blank" rel="noopener">Code</a></li>
     </ul>
   </li>
 </ul>

@@ -11,5 +11,5 @@
 .contact-icon svg { width: 20px; height: 20px; display: block; }
 .reward-line { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 .reward { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.post-content a.entry-link { display: inline-flex; align-items: center; margin-left: 8px; padding: 1px 10px; font-size: 13px; line-height: 1.5; color: var(--secondary); border: 1px solid var(--border); border-radius: 999px; white-space: nowrap; box-shadow: none; text-decoration: none; transition: color .15s, border-color .15s; vertical-align: 1px; }
-.post-content a.entry-link:hover { color: #2a5db0; border-color: #2a5db0; box-shadow: none; }
+.post-content a.code-btn { display: inline-flex; align-items: center; margin-left: 8px; padding: 1px 10px; font-size: 13px; line-height: 1.5; color: var(--secondary); border: 1px solid var(--border); border-radius: 999px; white-space: nowrap; box-shadow: none; text-decoration: none; transition: color .15s, border-color .15s; vertical-align: 1px; }
+.post-content a.code-btn:hover { color: #2a5db0; border-color: #2a5db0; box-shadow: none; }
