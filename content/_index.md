@@ -19,11 +19,11 @@ compiler testing** to identify security vulnerabilities and performance regressi
       <li><span class="reward-line"><span>Exploited the Ubuntu kernel and the NVIDIA Container Toolkit</span><span class="reward">$60,000</span></span></li>
     </ul>
   </li>
-  <li><strong><a href="https://github.com/NVIDIA/product-security/tree/main/2026/5861" target="_blank" rel="noopener">NVIDIA GPU Driver</a></strong>
+  <li><strong>NVIDIA GPU Driver</strong>
     <ul>
-      <li><span class="reward-line"><span><a href="https://www.cve.org/CVERecord?id=CVE-2026-47563" target="_blank" rel="noopener">CVE-2026-47563</a>: Kernel NULL pointer dereference</span><a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47563" target="_blank" rel="noopener">Code</a></span></li>
-      <li><span class="reward-line"><span><a href="https://www.cve.org/CVERecord?id=CVE-2026-47559" target="_blank" rel="noopener">CVE-2026-47559</a>: Cross-user GPU memory read/write</span><a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47559" target="_blank" rel="noopener">Code</a></span></li>
-      <li><span class="reward-line"><span><a href="https://www.cve.org/CVERecord?id=CVE-2026-47591" target="_blank" rel="noopener">CVE-2026-47591</a>: Read-only memory bypass leading to root</span><a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47591" target="_blank" rel="noopener">Code</a></span></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47563" target="_blank" rel="noopener">CVE-2026-47563</a>: Kernel NULL pointer dereference<a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47563" target="_blank" rel="noopener">Code</a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47559" target="_blank" rel="noopener">CVE-2026-47559</a>: Cross-user GPU memory read/write<a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47559" target="_blank" rel="noopener">Code</a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47591" target="_blank" rel="noopener">CVE-2026-47591</a>: Read-only memory bypass leading to root<a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47591" target="_blank" rel="noopener">Code</a></li>
     </ul>
   </li>
 </ul>
