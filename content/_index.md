@@ -2,8 +2,7 @@
 title: "About"
 ---
 
-Hi! I'm **Junghyun Park**, a Ph.D. student in the
-[Computer Security Lab (CompSec)](https://compsec.snu.ac.kr/) at **Seoul National University**.
+I am a Ph.D. student in the [CompSec Lab](https://compsec.snu.ac.kr/), Department of Electrical and Computer Engineering, Seoul National University, advised by Prof. Byoungyoung Lee.
 
 ## Research Interests
 
