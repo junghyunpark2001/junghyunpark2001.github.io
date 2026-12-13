@@ -1,0 +1,102 @@
+% Compile with pdfLaTeX (also compatible with Overleaf).
+% This CV uses only information supplied by Junghyun Park or confirmed below.
+% Sources checked on 2026-11-04 (ZeroDay Cloud entry: https://www.zeroday.cloud/2026-competition, 2026-12-11):
+%   https://compsec.snu.ac.kr/people
+%   https://compsec.snu.ac.kr/people/junghyunpark
+%   https://compsec.snu.ac.kr/cves
+%   https://sees.snu.ac.kr/
+%   https://advising.snu.ac.kr/resources_411/
+% The supplied cv.pdf belongs to Jaeyoung Chung and is a layout reference only.
+% Pending: exact graduate degree track.
+% Education years were supplied by Junghyun Park; months are not specified.
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,left=22mm,right=22mm,top=16mm,bottom=17mm]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{accent}{HTML}{00568A}
+\definecolor{linkblue}{HTML}{1964A3}
+\hypersetup{
+  colorlinks=true,
+  urlcolor=linkblue,
+  linkcolor=linkblue,
+  pdftitle={Junghyun Park - Curriculum Vitae},
+  pdfauthor={Junghyun Park},
+  pdfsubject={Research interests, education, vulnerability disclosures, hacking competitions, projects, and teaching},
+  pdfkeywords={Junghyun Park, GPU security, logic bugs, access-control bugs, GPU kernel memory safety, deep learning compiler testing}
+}
+\urlstyle{same}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\linespread{1.05}
+\raggedright
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{12pt}%
+  {\color{accent}\Large\bfseries #1\par}%
+  \vspace{2pt}{\color{accent}\hrule height 0.4pt}\vspace{7pt}%
+}
+\newcommand{\cvelink}[1]{%
+  \href{https://www.cve.org/CVERecord?id=#1}{#1}%
+}
+
+\begin{document}
+
+\begin{center}
+  {\fontsize{29}{34}\selectfont\color{accent} Junghyun Park}\par
+  \vspace{3pt}
+  {\large Ph.D. Student, CompSec Lab}\par
+  Dept. of Electrical and Computer Engineering, Seoul National University\par
+  \vspace{2pt}
+  \href{mailto:mastpark2001@snu.ac.kr}{mastpark2001@snu.ac.kr}
+  \enspace\textbar\enspace
+  \href{https://compsec.snu.ac.kr/}{CompSec Lab at SNU}
+\end{center}
+
+\cvsection{Research Interests}
+My research focuses on GPU security, particularly logic and access-control bugs
+in GPU drivers. I am also interested in detecting memory-safety bugs in GPU
+kernels and analyzing their security impact. In addition, I study deep learning
+compiler testing to identify security vulnerabilities and performance regressions.
+
+\cvsection{Education}
+\textbf{Seoul National University}, Seoul, South Korea\hfill 2025--Present\par
+Ph.D. student, Department of Electrical and Computer Engineering\par
+Computer Security Lab (CompSec)
+
+\par\addvspace{8pt}
+\textbf{Seoul National University}, Seoul, South Korea\hfill 2021--2025\par
+B.S. in Earth and Environmental Sciences\par
+Combined Major in Intelligent Communications
+
+\cvsection{Vulnerability Disclosures}
+{\small
+  \href{https://github.com/NVIDIA/product-security/tree/main/2026/5861}{NVIDIA GPU Driver}:
+  \cvelink{CVE-2026-47563}, \cvelink{CVE-2026-47559}, \cvelink{CVE-2026-47591}.\par
+}
+
+\cvsection{Hacking Competitions}
+\textbf{ZeroDay.cloud 2026}\par
+Exploited the Ubuntu kernel and the NVIDIA Container Toolkit. Reward: \$60,000 (Team: CompSec@SNU).
+
+\cvsection{Projects}
+\textbf{LLM Harness Fuzzing} (Samsung DX)\par
+Used LLMs to generate fuzzing harnesses for open-source projects and fuzzed
+the target programs using these harnesses.
+
+\cvsection{Teaching Experience}
+\textbf{Teaching Assistant}\hfill Spring 2026\par
+Programming Methodology (430.211)\par
+Seoul National University
+
+\end{document}

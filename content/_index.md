@@ -21,9 +21,9 @@ compiler testing** to identify security vulnerabilities and performance regressi
   </li>
   <li><strong><a href="https://github.com/NVIDIA/product-security/tree/main/2026/5861" target="_blank" rel="noopener">NVIDIA GPU Driver</a></strong>
     <ul>
-      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47563" target="_blank" rel="noopener">CVE-2026-47563</a></li>
-      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47559" target="_blank" rel="noopener">CVE-2026-47559</a></li>
-      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47591" target="_blank" rel="noopener">CVE-2026-47591</a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47563" target="_blank" rel="noopener">CVE-2026-47563</a>: NULL pointer dereference in <code>nvidia_vma_access()</code><span class="entry-links"><a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47563" target="_blank" rel="noopener">Code</a></span></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47559" target="_blank" rel="noopener">CVE-2026-47559</a>: Cross-UID GPU memory read/write via unvalidated <code>hClientShare</code><span class="entry-links"><a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47559" target="_blank" rel="noopener">Code</a></span></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-47591" target="_blank" rel="noopener">CVE-2026-47591</a>: Read-only bypass in NVOS32 OS-descriptor import (LPE)<span class="entry-links"><a class="entry-link" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47591" target="_blank" rel="noopener">Code</a></span></li>
     </ul>
   </li>
 </ul>

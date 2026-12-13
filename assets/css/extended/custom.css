@@ -11,3 +11,5 @@
 .contact-icon svg { width: 20px; height: 20px; display: block; }
 .reward-line { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 .reward { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.entry-links { margin-left: 8px; }
+.entry-link { font-size: 0.85em; padding: 1px 8px; border: 1px solid var(--border); border-radius: 4px; box-shadow: none !important; }

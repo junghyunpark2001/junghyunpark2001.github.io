@@ -1,4 +1,8 @@
-public/
+/public/
 resources/_gen/
 .hugo_build.lock
 .DS_Store
+cv/private/
+cv/**/*.aux
+cv/**/*.log
+cv/**/*.out
