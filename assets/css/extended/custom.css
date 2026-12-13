@@ -1,5 +1,5 @@
 .home-header { display: flex; align-items: center; gap: 24px; margin-bottom: 24px; }
-.home-photo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; flex-shrink: 0; margin: 0 !important; }
+.home-photo { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex-shrink: 0; margin: 0 !important; }
 .home-role { color: var(--secondary); margin-top: 4px; }
 @media (max-width: 480px) { .home-header { flex-direction: column; text-align: center; } }
 .home-about .post-content h2 { border-bottom: 1px solid var(--border); padding-bottom: 4px; }

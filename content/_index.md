@@ -16,6 +16,10 @@ compiler testing** to identify security vulnerabilities and performance regressi
 
 - **NVIDIA GPU Driver** — CVE-2026-47563, CVE-2026-47559, CVE-2026-47591
 
+## Hacking Competitions
+
+- **ZeroDay.cloud 2026** — Exploited the Ubuntu kernel and the NVIDIA Container Toolkit. Reward: $60,000 (Team: CompSec@SNU)
+
 ## Publications
 
 <!-- TODO -->
