@@ -114,3 +114,4 @@ h1, .post-title { font-size: 34px; font-weight: 700; line-height: 1.25; }
 @media print {
   .appnav .nav-controls, .top-link { display: none; }
 }
+.post-content figure img[src$="/zeroday-cloud-stage.png"], .post-content figure img[src$="/zeroday-cloud-2026-award.jpg"] { display: block; margin-left: auto; margin-right: auto; }
