@@ -14,7 +14,8 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
-\usepackage[a4paper,left=22mm,right=22mm,top=16mm,bottom=17mm]{geometry}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[a4paper,left=20mm,right=20mm,top=16mm,bottom=17mm]{geometry}
 \usepackage{microtype}
 \usepackage{xcolor}
 \usepackage{hyperref}
@@ -23,12 +24,11 @@
   \pdfgentounicode=1
 \fi
 
-\definecolor{accent}{HTML}{00568A}
-\definecolor{linkblue}{HTML}{1964A3}
+% Monochrome: black ink on white paper, square rules, matching the website.
 \hypersetup{
   colorlinks=true,
-  urlcolor=linkblue,
-  linkcolor=linkblue,
+  urlcolor=black,
+  linkcolor=black,
   pdftitle={Junghyun Park - Curriculum Vitae},
   pdfauthor={Junghyun Park},
   pdfsubject={Research interests, education, vulnerability disclosures, hacking competitions, projects, and teaching},
@@ -38,30 +38,36 @@
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{3pt}
-\linespread{1.05}
+\linespread{1.1}
 \raggedright
+\setlength{\fboxsep}{0pt}
 
+% Section heading: bold uppercase label over a heavy rule.
 \newcommand{\cvsection}[1]{%
-  \par\addvspace{12pt}%
-  {\color{accent}\Large\bfseries #1\par}%
-  \vspace{2pt}{\color{accent}\hrule height 0.4pt}\vspace{7pt}%
+  \par\addvspace{13pt}%
+  {\small\bfseries\MakeUppercase{\textls[60]{#1}}\par}%
+  \vspace{3pt}\hrule height 1.2pt\vspace{7pt}%
 }
+% Underlined link, like the site's text links.
+\newcommand{\ulink}[2]{\href{#1}{\underline{#2}}}
 \newcommand{\cvelink}[1]{%
-  \href{https://www.cve.org/CVERecord?id=#1}{#1}%
+  \ulink{https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md\#acknowledgements}{#1}%
 }
 
 \begin{document}
 
-\begin{center}
-  {\fontsize{29}{34}\selectfont\color{accent} Junghyun Park}\par
-  \vspace{3pt}
-  {\large Ph.D. Student, CompSec Lab}\par
-  Dept. of Electrical and Computer Engineering, Seoul National University\par
-  \vspace{2pt}
-  \href{mailto:mastpark2001@snu.ac.kr}{mastpark2001@snu.ac.kr}
-  \enspace\textbar\enspace
-  \href{https://compsec.snu.ac.kr/}{CompSec Lab at SNU}
-\end{center}
+% Header: name in an ink-filled block, as in the site's navigation bar.
+\colorbox{black}{\parbox[c][30pt][c]{\dimexpr\linewidth}{%
+  \hspace{10pt}{\color{white}\fontsize{22}{26}\selectfont\bfseries Junghyun Park}}}\par
+\vspace{8pt}
+{\bfseries Ph.D. Student, CompSec Lab}\enspace\textbar\enspace
+Dept. of Electrical and Computer Engineering, Seoul National University\par
+\ulink{mailto:mastpark2001@snu.ac.kr}{mastpark2001@snu.ac.kr}
+\enspace\textbar\enspace
+\ulink{https://junghyunpark2001.github.io}{junghyunpark2001.github.io}
+\enspace\textbar\enspace
+\ulink{https://github.com/junghyunpark2001/cves}{github.com/junghyunpark2001/cves}\par
+\vspace{4pt}\hrule height 2pt
 
 \cvsection{Research Interests}
 My research focuses on GPU security, particularly logic and access-control bugs
@@ -80,14 +86,14 @@ B.S. in Earth and Environmental Sciences\par
 Combined Major in Intelligent Communications
 
 \cvsection{Vulnerability Disclosures}
-{\small
-  \href{https://github.com/NVIDIA/product-security/tree/main/2026/5861}{NVIDIA GPU Driver}:
-  \cvelink{CVE-2026-47563}, \cvelink{CVE-2026-47559}, \cvelink{CVE-2026-47591}.\par
-}
+\textbf{NVIDIA GPU Driver}\par
+\cvelink{CVE-2026-47563}\enspace Kernel NULL pointer dereference\par
+\cvelink{CVE-2026-47559}\enspace Cross-user GPU memory read/write\par
+\cvelink{CVE-2026-47591}\enspace Read-only memory bypass leading to root
 
 \cvsection{Hacking Competitions}
-\textbf{ZeroDay.cloud 2026}\par
-Exploited the Ubuntu kernel and the NVIDIA Container Toolkit. Reward: \$60,000 (Team: CompSec@SNU).
+\textbf{\ulink{https://www.zeroday.cloud/2026-competition}{ZeroDay.cloud 2026}} (Team: CompSec@SNU)\hfill\textbf{\$60,000}\par
+Exploited the Ubuntu kernel and the NVIDIA Container Toolkit
 
 \cvsection{Projects}
 \textbf{LLM Harness Fuzzing} (Samsung DX)\par

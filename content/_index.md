@@ -13,20 +13,33 @@ compiler testing** to identify security vulnerabilities and performance regressi
 
 ## Vulnerabilities & Exploits
 
-<ul>
-  <li><strong><a href="https://www.zeroday.cloud/2026-competition" target="_blank" rel="noopener">ZeroDay.cloud 2026</a></strong> (Team: CompSec@SNU)
-    <ul>
-      <li><span class="reward-line"><span>Exploited the Ubuntu kernel and the NVIDIA Container Toolkit</span><span class="reward">$60,000</span></span></li>
-    </ul>
-  </li>
-  <li><strong>NVIDIA GPU Driver</strong>
-    <ul>
-      <li><a href="https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md#acknowledgements" target="_blank" rel="noopener">CVE-2026-47563</a>: Kernel NULL pointer dereference<a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47563" target="_blank" rel="noopener">Code</a></li>
-      <li><a href="https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md#acknowledgements" target="_blank" rel="noopener">CVE-2026-47559</a>: Cross-user GPU memory read/write<a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47559" target="_blank" rel="noopener">Code</a></li>
-      <li><a href="https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md#acknowledgements" target="_blank" rel="noopener">CVE-2026-47591</a>: Read-only memory bypass leading to root<a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47591" target="_blank" rel="noopener">Code</a></li>
-    </ul>
-  </li>
-</ul>
+<div class="table-panel">
+<table>
+  <thead><tr><th colspan="2">Competition</th><th class="numeric">Reward</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><a href="https://www.zeroday.cloud/2026-competition" target="_blank" rel="noopener">ZeroDay.cloud 2026</a><span class="cell-sub">Team: CompSec@SNU</span></td>
+      <td>Exploited the Ubuntu kernel and the NVIDIA Container Toolkit</td>
+      <td class="numeric reward">$60,000</td>
+    </tr>
+  </tbody>
+  <thead><tr><th colspan="3">NVIDIA GPU Driver</th></tr></thead>
+  <tbody>
+    <tr>
+      <td class="nowrap"><a href="https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md#acknowledgements" target="_blank" rel="noopener">CVE-2026-47563</a><a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47563" target="_blank" rel="noopener">Code</a></td>
+      <td colspan="2">Kernel NULL pointer dereference</td>
+    </tr>
+    <tr>
+      <td class="nowrap"><a href="https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md#acknowledgements" target="_blank" rel="noopener">CVE-2026-47559</a><a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47559" target="_blank" rel="noopener">Code</a></td>
+      <td colspan="2">Cross-user GPU memory read/write</td>
+    </tr>
+    <tr>
+      <td class="nowrap"><a href="https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md#acknowledgements" target="_blank" rel="noopener">CVE-2026-47591</a><a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47591" target="_blank" rel="noopener">Code</a></td>
+      <td colspan="2">Read-only memory bypass leading to root</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ## Publications
 
@@ -34,12 +47,17 @@ compiler testing** to identify security vulnerabilities and performance regressi
 
 ## Education
 
-<p class="entry-date">2025 – Present</p>
-
-**Seoul National University**  
-Ph.D. in Electrical and Computer Engineering
-
-<p class="entry-date">2021 – 2025</p>
-
-**Seoul National University**  
-B.S. in Earth and Environmental Sciences (Combined Major in Intelligent Communications)
+<div class="table-panel">
+<table>
+  <tbody>
+    <tr>
+      <td><strong>Seoul National University</strong><span class="cell-sub">Ph.D. in Electrical and Computer Engineering</span></td>
+      <td class="numeric muted">2025 – Present</td>
+    </tr>
+    <tr>
+      <td><strong>Seoul National University</strong><span class="cell-sub">B.S. in Earth and Environmental Sciences (Combined Major in Intelligent Communications)</span></td>
+      <td class="numeric muted">2021 – 2025</td>
+    </tr>
+  </tbody>
+</table>
+</div>

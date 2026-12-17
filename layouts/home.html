@@ -1,14 +1,14 @@
 {{- define "main" }}
-<article class="post-single home-about">
-  <header class="home-header">
+<article class="home-about">
+  <section class="page-heading">
     {{- with site.Params.profileImage }}
-    <img class="home-photo" src="{{ . | relURL }}" alt="{{ site.Title }}" width="96" height="96">
+    <img class="home-photo" src="{{ . | relURL }}" alt="{{ site.Title }}" width="88" height="88">
     {{- end }}
     <div>
-      <h1 class="post-title">{{ site.Title }}</h1>
-      <p class="home-role">{{ site.Params.role | markdownify }}</p>
+      <h1>{{ site.Title }}</h1>
+      <p class="page-description">{{ site.Params.role | markdownify }}</p>
     </div>
-  </header>
+  </section>
   <div class="post-content md-content">
     {{ .Content }}
     {{- with site.Params.contacts }}
