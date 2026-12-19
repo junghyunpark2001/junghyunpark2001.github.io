@@ -12,8 +12,15 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage[default]{sourcesanspro}
-\usepackage[letterpaper,left=22mm,right=22mm,top=20mm,bottom=20mm]{geometry}
-\usepackage{microtype}
+\usepackage[letterpaper,left=22mm,right=22mm,top=16mm,bottom=14mm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{microtype}
+  \newcommand{\spacedcaps}[1]{\textls[150]{#1}}
+\else
+  % XeTeX/tectonic: microtype letterspacing is unavailable, use fontspec instead.
+  \newcommand{\spacedcaps}[1]{{\addfontfeature{LetterSpace=15}#1}}
+\fi
 \usepackage{hyperref}
 \ifdefined\pdfgentounicode
   \input{glyphtounicode}
@@ -26,20 +33,20 @@
   linkcolor=black,
   pdftitle={Junghyun Park - Curriculum Vitae},
   pdfauthor={Junghyun Park},
-  pdfsubject={Research interests, education, vulnerability disclosures, hacking competitions, projects, and teaching},
+  pdfsubject={Research interests, education, publications, vulnerability disclosures, hacking competitions, projects, and teaching},
   pdfkeywords={Junghyun Park, GPU security, logic bugs, access-control bugs, GPU kernel memory safety, deep learning compiler testing}
 }
 \urlstyle{same}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{2pt}
-\linespread{1.12}
+\linespread{1.07}
 \raggedright
 
 % Section: spaced bold capitals followed by a hairline to the margin.
 \newcommand{\cvsection}[1]{%
-  \par\addvspace{16pt}%
-  \noindent{\small\bfseries\MakeUppercase{\textls[150]{#1}}}%
+  \par\addvspace{13pt}%
+  \noindent{\small\bfseries\spacedcaps{\MakeUppercase{#1}}}%
   \hspace{8pt}\leaders\hrule height 3.3pt depth -2.9pt\hfill\null\par
   \vspace{8pt}%
 }
@@ -78,6 +85,11 @@ Computer Security Lab (CompSec), advised by Prof. Byoungyoung Lee
 \cventry{Seoul National University}{Seoul, South Korea}{2021--2025}
 B.S. in Earth and Environmental Sciences\par
 Combined Major in Intelligent Communications
+
+\cvsection{Publications}
+\par\addvspace{4pt}%
+{\large\bfseries DLPERF: Detecting Performance Regressions in DL Inference Engines via Path-Level Testing}\par
+49th IEEE/ACM International Conference on Software Engineering (ICSE 2027)
 
 \cvsection{Vulnerability Disclosures}
 \cventry{NVIDIA GPU Driver}{}{2026}
