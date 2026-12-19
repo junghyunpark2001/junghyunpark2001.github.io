@@ -6,3 +6,6 @@ cv/private/
 cv/**/*.aux
 cv/**/*.log
 cv/**/*.out
+
+# Contains unpublished bug details: never commit or push
+content/posts/zeroday-cloud-2026/
