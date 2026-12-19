@@ -54,7 +54,7 @@ compiler testing** to identify security vulnerabilities and performance regressi
 <table>
   <tbody>
     <tr>
-      <td><strong>DLPERF: Detecting Performance Regressions in DL Inference Engines via Path-Level Testing</strong><span class="cell-sub">49th IEEE/ACM International Conference on Software Engineering (ICSE 2027)</span></td>
+      <td><strong>DLPERF: Detecting Performance Regressions in DL Inference Engines via Path-Level Testing</strong><span class="cell-sub">ICSE 2027 (to appear)</span></td>
       <td class="numeric muted">2027</td>
     </tr>
   </tbody>
