@@ -11,7 +11,7 @@ in GPU drivers. I am also interested in detecting memory-safety bugs in GPU
 kernels and analyzing their security impact. In addition, I study **deep learning
 compiler testing** to identify security vulnerabilities and performance regressions.
 
-## Vulnerabilities & Exploits
+## Hacking Competitions
 
 <div class="table-panel">
 <table>
@@ -23,19 +23,26 @@ compiler testing** to identify security vulnerabilities and performance regressi
       <td class="numeric reward">$60,000</td>
     </tr>
   </tbody>
-  <thead><tr><th colspan="3">NVIDIA GPU Driver</th></tr></thead>
+</table>
+</div>
+
+## Reported Vulnerabilities
+
+<div class="table-panel">
+<table>
+  <thead><tr><th colspan="2">NVIDIA GPU Driver</th></tr></thead>
   <tbody>
     <tr>
       <td class="nowrap"><a href="https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md#acknowledgements" target="_blank" rel="noopener">CVE-2026-47563</a><a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47563" target="_blank" rel="noopener">Code</a></td>
-      <td colspan="2">Kernel NULL pointer dereference</td>
+      <td>Kernel NULL pointer dereference</td>
     </tr>
     <tr>
       <td class="nowrap"><a href="https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md#acknowledgements" target="_blank" rel="noopener">CVE-2026-47559</a><a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47559" target="_blank" rel="noopener">Code</a></td>
-      <td colspan="2">Cross-user GPU memory read/write</td>
+      <td>Cross-user GPU memory read/write</td>
     </tr>
     <tr>
       <td class="nowrap"><a href="https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md#acknowledgements" target="_blank" rel="noopener">CVE-2026-47591</a><a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47591" target="_blank" rel="noopener">Code</a></td>
-      <td colspan="2">Read-only memory bypass leading to root</td>
+      <td>Read-only memory bypass leading to root</td>
     </tr>
   </tbody>
 </table>
