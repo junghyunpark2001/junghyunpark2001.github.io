@@ -42,7 +42,7 @@ compiler testing** to identify security vulnerabilities and performance regressi
     </tr>
     <tr>
       <td class="nowrap"><a href="https://github.com/NVIDIA/product-security/blob/main/2026/5861/5861.md#acknowledgements" target="_blank" rel="noopener">CVE-2026-47591</a><a class="code-btn" href="https://github.com/junghyunpark2001/cves/tree/main/CVE-2026-47591" target="_blank" rel="noopener">Code</a></td>
-      <td>Read-only memory bypass leading to root</td>
+      <td>Local privilege escalation (LPE) via read-only memory bypass</td>
     </tr>
   </tbody>
 </table>
